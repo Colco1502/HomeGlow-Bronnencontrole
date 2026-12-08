@@ -1,0 +1,26 @@
+name: Bronnencontrole
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 00:00 Amsterdam in de winter
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bronnen live ophalen
+        id: run
+        run: python3 linkcontrole.py
+        continue-on-error: true
+      - name: Verslag bewaren
+        run: |
+          git config user.name "bronnencontrole"
+          git config user.email "bronnencontrole@users.noreply.github.com"
+          git add uitkomst-*.md laatste.md
+          git commit -m "Bronnencontrole $(date -u +%F)" || echo "niets nieuws"
+          git push
+      - name: Falen als er iets afwijkt
+        if: steps.run.outcome == 'failure'
+        run: exit 1
