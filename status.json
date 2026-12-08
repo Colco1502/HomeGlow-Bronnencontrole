@@ -1,0 +1,29 @@
+{
+  "bijgewerkt": "2026-12-08T11:56:57+0100",
+  "groepen": {
+    "warmte": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    },
+    "overig": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    },
+    "gemeente": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    },
+    "gas": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    },
+    "huur": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    },
+    "isde": {
+      "ok": true,
+      "laatst_ok": "2026-12-08"
+    }
+  }
+}

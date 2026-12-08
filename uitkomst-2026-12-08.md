@@ -1,6 +1,6 @@
 # Bronnencontrole 2026-12-08
 
-Gecontroleerd op 2026-12-08 11:37 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-08 11:56 (live opgehaald door GitHub Actions).
 
 34 van 34 links geven 200 en, waar van toepassing, de verwachte tekst.
 
@@ -22,11 +22,11 @@ Gecontroleerd op 2026-12-08 11:37 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 08 Dec 2026 10:38:08 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 08 Dec 2026 10:57:22 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
-| 200 | https://www.purmerend.nl/duurzaamheidslening |  |  |
-| 200 | https://www.purmerend.nl/subsidie-duurzame-energiemaatregelen |  |  |
+| 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
+| 200 | https://www.purmerend.nl/subsidie-duurzame-energiemaatregelen |  | verwachte tekst gevonden |
 | 200 | https://www.rijksoverheid.nl/actueel/nieuws/2026/09/29/noodfonds-energie-gaat-open |  |  |
 | 200 | https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/is-de-verhuurder-verplicht-energiebesparende-voorzieningen-aan-een-woning-aan-te-brengen |  |  |
 | 200 | https://www.rijksoverheid.nl/onderwerpen/koopkracht/vraag-en-antwoord/hoe-krijg-ik-geld-terug-uit-het-noodfonds-energie |  |  |
