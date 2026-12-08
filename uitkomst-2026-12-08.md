@@ -1,0 +1,44 @@
+# Bronnencontrole 2026-12-08
+
+Gecontroleerd op 2026-12-08 11:37 (live opgehaald door GitHub Actions).
+
+34 van 34 links geven 200 en, waar van toepassing, de verwachte tekst.
+
+## Alle links
+
+| Status | Link | Laatst gewijzigd volgens de server | Notitie |
+| --- | --- | --- | --- |
+| 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Tue, 08 Dec 2026 09:23:27 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Tue, 08 Dec 2026 09:16:41 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Tue, 08 Dec 2026 09:15:04 GMT |  |
+| 200 | https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen |  |  |
+| 200 | https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen |  |  |
+| 200 | https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent |  |  |
+| 200 | https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 |  |  |
+| 200 | https://www.energieloketten.nl/purmerend |  | verwachte tekst gevonden |
+| 200 | https://homeglow.tech/privacy |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/energieprijzen-voor-besparingen |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/alles-over-isoleren |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 08 Dec 2026 10:38:08 GMT |  |
+| 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
+| 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
+| 200 | https://www.purmerend.nl/duurzaamheidslening |  |  |
+| 200 | https://www.purmerend.nl/subsidie-duurzame-energiemaatregelen |  |  |
+| 200 | https://www.rijksoverheid.nl/actueel/nieuws/2026/09/29/noodfonds-energie-gaat-open |  |  |
+| 200 | https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/is-de-verhuurder-verplicht-energiebesparende-voorzieningen-aan-een-woning-aan-te-brengen |  |  |
+| 200 | https://www.rijksoverheid.nl/onderwerpen/koopkracht/vraag-en-antwoord/hoe-krijg-ik-geld-terug-uit-het-noodfonds-energie |  |  |
+| 200 | https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/mag-ik-mijn-huurwoning-verbouwen-of-renoveren |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde/gemeenten |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027 |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde/woningeigenaren |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp |  |  |
+| 200 | https://rvo.nl/subsidies-financiering/svoh |  |  |
+| 200 | https://svpparticulier.nl/over-svp |  | verwachte tekst gevonden |
+| 200 | https://svpparticulier.nl/standaard-tarief |  | verwachte tekst gevonden |
+| 200 | https://svpparticulier.nl/tarieven |  |  |
+| 200 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  |  |
