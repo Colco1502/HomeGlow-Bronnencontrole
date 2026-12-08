@@ -1,8 +1,8 @@
 # Bronnencontrole 2026-12-08
 
-Gecontroleerd op 2026-12-08 11:56 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-08 13:06 (live opgehaald door GitHub Actions).
 
-34 van 34 links geven 200 en, waar van toepassing, de verwachte tekst.
+38 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
 ## Alle links
 
@@ -17,12 +17,12 @@ Gecontroleerd op 2026-12-08 11:56 (live opgehaald door GitHub Actions).
 | 200 | https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 |  |  |
 | 200 | https://www.energieloketten.nl/purmerend |  | verwachte tekst gevonden |
 | 200 | https://homeglow.tech/privacy |  |  |
-| 200 | https://milieucentraal.nl/energie-besparen/energieprijzen-voor-besparingen |  |  |
+| 200 | https://milieucentraal.nl/energie-besparen/energieprijzen-voor-besparingen |  | verwachte tekst gevonden |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/alles-over-isoleren |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 08 Dec 2026 10:57:22 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 08 Dec 2026 12:07:26 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
@@ -42,3 +42,7 @@ Gecontroleerd op 2026-12-08 11:56 (live opgehaald door GitHub Actions).
 | 200 | https://svpparticulier.nl/standaard-tarief |  | verwachte tekst gevonden |
 | 200 | https://svpparticulier.nl/tarieven |  |  |
 | 200 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  |  |
+| 200 | https://www.milieucentraal.nl/energie-besparen/isoleren-en-besparen/vloerisolatie/ |  | verwachte tekst gevonden |
+| 200 | https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/gaat-de-huur-omhoog-na-renovatie |  |  |
+| 200 | https://purmerend.nl/subsidies-en-belastingen/subsidieregelingen/subsidie-duurzame-energiemaatregelen |  | verwachte tekst gevonden |
+| 200 | https://purmerend.nl/wonen/purmerend-ontwikkeling/algemeen/duurzaam-purmerend/duurzaamheidslening |  | verwachte tekst gevonden |
