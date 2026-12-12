@@ -1,16 +1,19 @@
-# Bronnencontrole 2026-12-11
+# Bronnencontrole 2026-12-12
 
-Gecontroleerd op 2026-12-11 12:54 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-12 13:06 (live opgehaald door GitHub Actions).
 
-38 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
+37 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
+
+## Aandacht
+- 403 https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf Forbidden
 
 ## Alle links
 
 | Status | Link | Laatst gewijzigd volgens de server | Notitie |
 | --- | --- | --- | --- |
-| 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Thu, 10 Dec 2026 16:55:30 GMT | verwachte tekst gevonden |
-| 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Thu, 10 Dec 2026 16:55:32 GMT | verwachte tekst gevonden |
-| 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Thu, 10 Dec 2026 16:56:28 GMT |  |
+| 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Fri, 11 Dec 2026 13:48:46 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Fri, 11 Dec 2026 13:53:41 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Fri, 11 Dec 2026 13:47:22 GMT |  |
 | 200 | https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen |  |  |
 | 200 | https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen |  |  |
 | 200 | https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent |  |  |
@@ -22,7 +25,7 @@ Gecontroleerd op 2026-12-11 12:54 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Fri, 11 Dec 2026 11:54:23 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Sat, 12 Dec 2026 12:06:48 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
@@ -41,7 +44,7 @@ Gecontroleerd op 2026-12-11 12:54 (live opgehaald door GitHub Actions).
 | 200 | https://svpparticulier.nl/over-svp |  | verwachte tekst gevonden |
 | 200 | https://svpparticulier.nl/standaard-tarief |  | verwachte tekst gevonden |
 | 200 | https://svpparticulier.nl/tarieven |  |  |
-| 200 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  |  |
+| 403 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  | Forbidden |
 | 200 | https://www.milieucentraal.nl/energie-besparen/isoleren-en-besparen/vloerisolatie/ |  | verwachte tekst gevonden |
 | 200 | https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/gaat-de-huur-omhoog-na-renovatie |  |  |
 | 200 | https://purmerend.nl/subsidies-en-belastingen/subsidieregelingen/subsidie-duurzame-energiemaatregelen |  | verwachte tekst gevonden |
