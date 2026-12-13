@@ -1,11 +1,8 @@
-# Bronnencontrole 2026-12-12
+# Bronnencontrole 2026-12-13
 
-Gecontroleerd op 2026-12-12 13:06 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-13 10:52 (live opgehaald door GitHub Actions).
 
-37 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
-
-## Aandacht
-- 403 https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf Forbidden
+38 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
 ## Alle links
 
@@ -25,7 +22,7 @@ Gecontroleerd op 2026-12-12 13:06 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Sat, 12 Dec 2026 12:06:48 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Sun, 13 Dec 2026 09:53:11 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
@@ -44,7 +41,7 @@ Gecontroleerd op 2026-12-12 13:06 (live opgehaald door GitHub Actions).
 | 200 | https://svpparticulier.nl/over-svp |  | verwachte tekst gevonden |
 | 200 | https://svpparticulier.nl/standaard-tarief |  | verwachte tekst gevonden |
 | 200 | https://svpparticulier.nl/tarieven |  |  |
-| 403 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  | Forbidden |
+| 200 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  |  |
 | 200 | https://www.milieucentraal.nl/energie-besparen/isoleren-en-besparen/vloerisolatie/ |  | verwachte tekst gevonden |
 | 200 | https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/gaat-de-huur-omhoog-na-renovatie |  |  |
 | 200 | https://purmerend.nl/subsidies-en-belastingen/subsidieregelingen/subsidie-duurzame-energiemaatregelen |  | verwachte tekst gevonden |
