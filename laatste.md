@@ -1,10 +1,11 @@
-# Bronnencontrole 2026-12-19
+# Bronnencontrole 2026-12-20
 
-Gecontroleerd op 2026-12-19 02:50 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-20 02:39 (live opgehaald door GitHub Actions).
 
-37 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
+36 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
 ## Aandacht
+- 403 https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen Forbidden
 - AFWIJKING https://svpparticulier.nl/standaard-tarief ontbreekt: 827,90
 
 ## Alle links
@@ -14,7 +15,7 @@ Gecontroleerd op 2026-12-19 02:50 (live opgehaald door GitHub Actions).
 | 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Fri, 18 Dec 2026 15:07:39 GMT | verwachte tekst gevonden |
 | 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Fri, 18 Dec 2026 15:10:16 GMT | verwachte tekst gevonden |
 | 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Fri, 18 Dec 2026 15:11:09 GMT |  |
-| 200 | https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen |  |  |
+| 403 | https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen |  | Forbidden |
 | 200 | https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen |  |  |
 | 200 | https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent |  |  |
 | 200 | https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 |  |  |
@@ -25,7 +26,7 @@ Gecontroleerd op 2026-12-19 02:50 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Sat, 19 Dec 2026 01:51:18 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Sun, 20 Dec 2026 01:39:35 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
