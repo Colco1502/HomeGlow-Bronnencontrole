@@ -1,12 +1,13 @@
-# Bronnencontrole 2026-12-20
+# Bronnencontrole 2026-12-21
 
-Gecontroleerd op 2026-12-20 02:39 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-21 02:47 (live opgehaald door GitHub Actions).
 
-36 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
+35 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
 ## Aandacht
 - 403 https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen Forbidden
 - AFWIJKING https://svpparticulier.nl/standaard-tarief ontbreekt: 827,90
+- 403 https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf Forbidden
 
 ## Alle links
 
@@ -26,7 +27,7 @@ Gecontroleerd op 2026-12-20 02:39 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Sun, 20 Dec 2026 01:39:35 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Mon, 21 Dec 2026 01:47:55 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
@@ -45,7 +46,7 @@ Gecontroleerd op 2026-12-20 02:39 (live opgehaald door GitHub Actions).
 | 200 | https://svpparticulier.nl/over-svp |  | verwachte tekst gevonden |
 | AFWIJKING | https://svpparticulier.nl/standaard-tarief |  | ontbreekt: 827,90 |
 | 200 | https://svpparticulier.nl/tarieven |  |  |
-| 200 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  |  |
+| 403 | https://zoek.officielebekendmakingen.nl/stcrt-2020-57490.pdf |  | Forbidden |
 | 200 | https://www.milieucentraal.nl/energie-besparen/isoleren-en-besparen/vloerisolatie/ |  | verwachte tekst gevonden |
 | 200 | https://www.rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/gaat-de-huur-omhoog-na-renovatie |  |  |
 | 200 | https://purmerend.nl/subsidies-en-belastingen/subsidieregelingen/subsidie-duurzame-energiemaatregelen |  | verwachte tekst gevonden |
