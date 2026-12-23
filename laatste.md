@@ -1,26 +1,23 @@
-# Bronnencontrole 2026-12-22
+# Bronnencontrole 2026-12-23
 
-Gecontroleerd op 2026-12-22 04:39 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-23 04:02 (live opgehaald door GitHub Actions).
 
-34 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
+37 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
 ## Aandacht
-- FOUT https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen The read operation timed out
-- FOUT https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent The read operation timed out
-- FOUT https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 The read operation timed out
 - AFWIJKING https://svpparticulier.nl/standaard-tarief ontbreekt: 827,90
 
 ## Alle links
 
 | Status | Link | Laatst gewijzigd volgens de server | Notitie |
 | --- | --- | --- | --- |
-| 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Mon, 21 Dec 2026 09:15:13 GMT | verwachte tekst gevonden |
-| 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Mon, 21 Dec 2026 09:14:36 GMT | verwachte tekst gevonden |
-| 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Mon, 21 Dec 2026 09:15:10 GMT |  |
+| 200 | https://www.acm.nl/nl/energie/warmte-en-koude/warmtetarieven/tarieven-warmte-en-koude | Tue, 22 Dec 2026 15:49:07 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/acm-stelt-maximumtarieven-warmte-2027-vast | Tue, 22 Dec 2026 15:55:19 GMT | verwachte tekst gevonden |
+| 200 | https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027 | Tue, 22 Dec 2026 15:53:40 GMT |  |
 | 200 | https://aedes.nl/verduurzaming/corporaties-zetten-fors-op-isoleren-woningen |  |  |
-| FOUT | https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen |  | The read operation timed out |
-| FOUT | https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent |  | The read operation timed out |
-| FOUT | https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 |  | The read operation timed out |
+| 200 | https://cbs.nl/nl-nl/longread/rapportages/2025/verbeterd-zicht-op-warmtenetten/3-warmteleveringen-bij-woningen |  |  |
+| 200 | https://cbs.nl/nl-nl/nieuws/2025/30/energiearmoede-in-2024-gestegen-naar-6-1-procent |  |  |
+| 200 | https://cbs.nl/nl-nl/nieuws/2026/30/afname-energiearmoede-stagneert-in-2025 |  |  |
 | 200 | https://www.energieloketten.nl/purmerend |  | verwachte tekst gevonden |
 | 200 | https://homeglow.tech/privacy |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/energieprijzen-voor-besparingen |  | verwachte tekst gevonden |
@@ -28,7 +25,7 @@ Gecontroleerd op 2026-12-22 04:39 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Tue, 22 Dec 2026 03:41:13 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Wed, 23 Dec 2026 03:02:33 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
