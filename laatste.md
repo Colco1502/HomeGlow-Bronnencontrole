@@ -1,6 +1,6 @@
-# Bronnencontrole 2026-12-26
+# Bronnencontrole 2026-12-27
 
-Gecontroleerd op 2026-12-26 03:43 (live opgehaald door GitHub Actions).
+Gecontroleerd op 2026-12-27 03:11 (live opgehaald door GitHub Actions).
 
 37 van 38 links geven 200 en, waar van toepassing, de verwachte tekst.
 
@@ -25,7 +25,7 @@ Gecontroleerd op 2026-12-26 03:43 (live opgehaald door GitHub Actions).
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/dakisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/isoleren-en-besparen/spouwmuurisolatie |  |  |
 | 200 | https://milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen |  |  |
-| 200 | https://nhnieuws.nl/nieuws/365858 | Sat, 26 Dec 2026 02:43:59 GMT |  |
+| 200 | https://nhnieuws.nl/nieuws/365858 | Sun, 27 Dec 2026 02:12:19 GMT |  |
 | 200 | https://www.purmerend.nl/aanvragen/subsidies/duurzaamheid-en-wonen/nationaal-isolatieprogramma |  | verwachte tekst gevonden |
 | 200 | https://www.purmerend.nl/duurzaam-thuis |  |  |
 | 200 | https://www.purmerend.nl/duurzaamheidslening |  | verwachte tekst gevonden |
