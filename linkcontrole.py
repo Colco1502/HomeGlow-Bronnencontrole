@@ -6,25 +6,30 @@ nu = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Amsterdam"))
 stempel = nu.strftime("%Y-%m-%d %H:%M")
 rijen, slecht, groepok = [], 0, {}
 for r in csv.DictReader(open("links.csv", encoding="utf-8"), delimiter=";"):
-    status, notitie, gewijzigd = "FOUT", "", ""
-    try:
-        req = urllib.request.Request(r["url"], headers={"User-Agent": "Mozilla/5.0 HomeGlow-bronnencontrole"})
-        with urllib.request.urlopen(req, timeout=30) as w:
-            status = str(w.status)
-            gewijzigd = w.headers.get("Last-Modified", "") or ""
-            tekst = re.sub(r"\s+", " ", html.unescape(w.read().decode("utf-8", "replace")))
-        if r.get("verwacht"):
-            mist = [v for v in r["verwacht"].split("|") if v not in tekst]
-            if mist:
-                status, notitie = "AFWIJKING", "ontbreekt: " + ", ".join(mist)
-            else:
-                notitie = "verwachte tekst gevonden"
-        if r.get("signaal") and r["signaal"] in tekst and status == "200":
-            status, notitie = "SIGNAAL", (notitie + "; " if notitie else "") + "nieuw: '" + r["signaal"] + "' staat nu op de pagina"
-    except urllib.error.HTTPError as e:
-        status, notitie = str(e.code), str(e.reason)
-    except Exception as e:
-        notitie = str(e)[:120]
+    for poging in range(3):  # een losse 403 of time-out mag geen mail geven
+        if poging:
+            time.sleep(20 * poging)
+        status, notitie, gewijzigd = "FOUT", "", ""
+        try:
+            req = urllib.request.Request(r["url"], headers={"User-Agent": "Mozilla/5.0 HomeGlow-bronnencontrole"})
+            with urllib.request.urlopen(req, timeout=30) as w:
+                status = str(w.status)
+                gewijzigd = w.headers.get("Last-Modified", "") or ""
+                tekst = re.sub(r"\s+", " ", html.unescape(w.read().decode("utf-8", "replace")))
+            if r.get("verwacht"):
+                mist = [v for v in r["verwacht"].split("|") if v not in tekst]
+                if mist:
+                    status, notitie = "AFWIJKING", "ontbreekt: " + ", ".join(mist)
+                else:
+                    notitie = "verwachte tekst gevonden"
+            if r.get("signaal") and r["signaal"] in tekst and status == "200":
+                status, notitie = "SIGNAAL", (notitie + "; " if notitie else "") + "nieuw: '" + r["signaal"] + "' staat nu op de pagina"
+        except urllib.error.HTTPError as e:
+            status, notitie = str(e.code), str(e.reason)
+        except Exception as e:
+            notitie = str(e)[:120]
+        if status == "200" or status in ("AFWIJKING", "SIGNAAL"):
+            break
     if status != "200":
         slecht += 1
     g = r.get("groep") or "overig"
