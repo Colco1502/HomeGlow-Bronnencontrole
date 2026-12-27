@@ -1,12 +1,12 @@
 {
-  "bijgewerkt": "2026-12-27T03:11:55+0100",
+  "bijgewerkt": "2026-12-27T16:51:56+0100",
   "groepen": {
     "warmte": {
-      "ok": false,
-      "laatst_ok": "2026-12-14"
+      "ok": true,
+      "laatst_ok": "2026-12-27"
     },
     "overig": {
-      "ok": true,
+      "ok": false,
       "laatst_ok": "2026-12-27"
     },
     "gemeente": {
