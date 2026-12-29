@@ -1,29 +1,29 @@
 {
-  "bijgewerkt": "2026-12-28T03:37:43+0100",
+  "bijgewerkt": "2026-12-29T05:32:34+0100",
   "groepen": {
     "warmte": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     },
     "overig": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     },
     "gemeente": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     },
     "gas": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     },
     "huur": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     },
     "isde": {
       "ok": true,
-      "laatst_ok": "2026-12-28"
+      "laatst_ok": "2026-12-29"
     }
   }
 }
